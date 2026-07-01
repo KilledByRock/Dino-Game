@@ -1,0 +1,1 @@
+audio_play_sound(DinoGameTypeBeat, 1, infinity)
